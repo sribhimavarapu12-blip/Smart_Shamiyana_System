@@ -66,20 +66,21 @@ Smart_Shamiyana_System/
 
 ## Application Screenshots
 
-Add your actual application screenshots inside a folder named `screenshots`.
-
 ### Customer Booking Page
 
-![Customer Booking](screenshots/customer-booking.png)
+![Customer Booking](screenshots/Customer%20Booking-1.png)
+
+![Customer Booking Details](screenshots/Customer%20Booking-2.png)
 
 ### Booking Status Page
 
-![Booking Status](screenshots/booking-status.png)
+![Booking Status](screenshots/Bokking%20Status.png)
 
 ### Owner Dashboard
 
-![Owner Dashboard](screenshots/owner-dashboard.png)
+![Owner Dashboard](screenshots/Owner%20Dashboard-1.png)
 
+![Owner Dashboard Details](screenshots/Owner%20Dashboard-2.png)
 ## How to Run Locally
 
 ### 1. Clone the Repository
