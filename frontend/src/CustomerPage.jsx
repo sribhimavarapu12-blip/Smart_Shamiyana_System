@@ -40,7 +40,7 @@ function CustomerPage() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:5000/api/bookings",
+        https://smart-shamiyana-backend.onrender.com
         {
           method: "POST",
           headers: {
