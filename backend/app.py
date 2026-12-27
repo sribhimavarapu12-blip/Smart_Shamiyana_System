@@ -6,10 +6,15 @@ from datetime import datetime, date
 from database import get_connection, create_table
 
 app = Flask(__name__)
-
 CORS(app, resources={
-    r"/api/*": {"origins": "http://localhost:5173"}
+    r"/api/*": {
+        "origins": [
+            "http://localhost:5173",
+            "https://smart-shamiyana-system.vercel.app"
+        ]
+    }
 })
+
 
 create_table()
 
