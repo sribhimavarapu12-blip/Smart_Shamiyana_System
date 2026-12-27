@@ -40,7 +40,7 @@ function CustomerPage() {
 
     try {
       const response = await fetch(
-        https://smart-shamiyana-backend.onrender.com
+        "https://smart-shamiyana-backend.onrender.com/api/bookings",
         {
           method: "POST",
           headers: {
@@ -95,7 +95,7 @@ function CustomerPage() {
 
     try {
       const response = await fetch(
-        `http://127.0.0.1:5000/api/bookings/${bookingId.trim()}`
+        `https://smart-shamiyana-backend.onrender.com/api/bookings/${bookingId.trim()}`
       );
 
       const data = await response.json();
