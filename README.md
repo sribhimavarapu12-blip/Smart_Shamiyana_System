@@ -1,16 +1,27 @@
-# Smart_Shamiyana_System
 # Smart Shamiyana Booking & Management System
 
+## Live Demo
+
+**Frontend:** https://smart-shamiyana-system.vercel.app/
+
+**Backend API:** https://smart-shamiyana-backend.onrender.com/
+
+**GitHub Repository:** https://github.com/sribhimavarapu12-blip/Smart_Shamiyana_System
+
 ## Project Overview
+
 Smart Shamiyana is a web-based booking and management application designed to simplify customer bookings and help shamiyana business owners manage their daily operations.
 
 ## Problem Statement
+
 Shamiyana owners often face difficulties handling last-minute booking requests, arranging materials, workers, and transportation within limited time.
 
 ## Proposed Solution
-This application provides a digital platform where customers can submit booking requests and owners can manage bookings through a dashboard.
+
+This application provides a digital platform where customers can submit booking requests and owners can manage bookings through a centralized dashboard.
 
 ## Features
+
 - Customer online booking
 - Owner dashboard
 - Approve and reject booking requests
@@ -21,42 +32,122 @@ This application provides a digital platform where customers can submit booking 
 - Payment tracking
 - Internal notifications
 - Booking reports and printable receipts
+- Booking history management
 
 ## Technologies Used
-- React.js
-- JavaScript
-- CSS
-- Python Flask
-- SQLite
-- LocalStorage
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend |
+| JavaScript | Application logic |
+| CSS | User interface styling |
+| Python Flask | Backend API |
+| SQLite | Database |
+| LocalStorage | Client-side data storage |
+| Vercel | Frontend deployment |
+| Render | Backend deployment |
 
 ## Project Structure
-- `frontend/` – React application
-- `backend/` – Flask API and SQLite database
+
+```text
+Smart_Shamiyana_System/
+├── backend/
+│   ├── app.py
+│   ├── database.py
+│   └── requirements.txt
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   ├── package.json
+│   └── index.html
+├── .gitignore
+└── README.md
+```
+
+## Application Screenshots
+
+Add your actual application screenshots inside a folder named `screenshots`.
+
+### Customer Booking Page
+
+![Customer Booking](screenshots/customer-booking.png)
+
+### Booking Status Page
+
+![Booking Status](screenshots/booking-status.png)
+
+### Owner Dashboard
+
+![Owner Dashboard](screenshots/owner-dashboard.png)
 
 ## How to Run Locally
 
-### Backend
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/sribhimavarapu12-blip/Smart_Shamiyana_System.git
+cd Smart_Shamiyana_System
+```
+
+### 2. Backend Setup
+
 ```bash
 cd backend
+python -m venv .venv
+```
+
+Activate the virtual environment on Windows:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
+```
+
+Start the backend:
+
+```bash
 python app.py
 ```
 
-### Frontend
+### 3. Frontend Setup
+
+Open another terminal:
+
 ```bash
 cd frontend
 npm install
+```
+
+Create a `.env` file inside the frontend folder:
+
+```env
+VITE_API_URL=http://127.0.0.1:5000
+```
+
+Start the frontend:
+
+```bash
 npm run dev
 ```
 
 Open the frontend URL displayed in the terminal.
 
 ## Future Enhancements
+
 - WhatsApp notifications
 - Online payment integration
 - Cloud-based inventory and payment storage
 - Worker availability management
 
 ## Project Status
-Developed as a practical business problem-solving project.
+
+Developed as a practical business problem-solving project and deployed for demonstration.
+
+## Author
+
+Developed as a Smart Shamiyana Booking & Management System project.
