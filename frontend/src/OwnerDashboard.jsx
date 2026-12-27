@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import "./OwnerDashboard.css";
 
-const API = "http://127.0.0.1:5000";
+const API = "https://smart-shamiyana-backend.onrender.com";
 
 const readStorage = (key, fallback = []) => {
   try {
